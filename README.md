@@ -113,7 +113,8 @@ To run locally:
 ```bash
 streamlit run app/streamlit_app.py
 ```
-
+Live Application: https://akhilleshgammbhir-ar-customer-churn-pre-appstreamlit-app-dp7iob.streamlit.app/
+GitHub Repository: https://github.com/akhilleshgammbhir-ar/customer-churn-prediction
 ## 9. Project Structure
 
 ```text
@@ -155,11 +156,11 @@ customer-churn-prediction/
 - Probability calibration and threshold tuning
 - Explainability using SHAP
 - Model monitoring and performance tracking
-- Deployment through a public application hosting platform
+- Improve deployment reliability, monitoring and model maintenance.
 - Evaluation using newer customer data
 
 ---
 
 **Project Category:** Data Science / Machine Learning  
 **Problem Type:** Binary Classification  
-**Status:** Local implementation and testing completed; portfolio publishing and deployment pending.
+**Status:** GitHub repository published and Streamlit application deployed and tested.
