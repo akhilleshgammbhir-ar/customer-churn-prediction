@@ -163,4 +163,4 @@ customer-churn-prediction/
 
 **Project Category:** Data Science / Machine Learning  
 **Problem Type:** Binary Classification  
-**Status:** GitHub repository published and Streamlit application deployed and tested.
+**Status:** Completed — GitHub repository published and Streamlit application deployed and tested.
