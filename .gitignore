@@ -1,0 +1,18 @@
+
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Data files
+data/*.csv
+
+data/*.db
+
+# Generated reports
+reports/*.csv
+
+# Keep the trained model available for deployment
+!app/churn_model.joblib
+data/*.sqbpro
