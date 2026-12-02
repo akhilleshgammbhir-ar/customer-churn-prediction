@@ -1,5 +1,9 @@
 # Customer Churn Prediction & Retention Prioritisation
 
+## Live Application
+
+**Streamlit App:** [Open Retail Demand Forecasting Dashboard](https://akhilleshgammbhir-ar-customer-churn-pre-appstreamlit-app-dp7iob.streamlit.app/)
+
 An end-to-end Data Science and Machine Learning portfolio project that predicts customer churn risk using IBM's public Telco Customer Churn dataset.
 
 ## 1. Business Problem
